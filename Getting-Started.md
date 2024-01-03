@@ -1,3 +1,4 @@
+## How to Run
 1. Download latest published release on GitHub
 2. Extract zip file
 3. Run CarCareTracker.exe
