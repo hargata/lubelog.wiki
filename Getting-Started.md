@@ -8,3 +8,4 @@ By default this application will launch at http://localhost, and because it runs
 
 ## Configuration.
 This app runs on Kestrel so all you need to do is configure appSettings.json to use either your IPv4 address or even implement https.
+Examples will be provided below for sample https implementation, but if you need more information you can refer to [MSDocs](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-8.0#configure-http-protocols-in-appsettingsjson)
