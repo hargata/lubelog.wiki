@@ -10,6 +10,7 @@ This app runs on Kestrel and runs on localhost by default, if you wish to host i
 
 ## Configuring for HTTPS
 If you plan on hosting and reaching this application outside of your network, you will need to configure HTTPS. Additionally, you should also enable authentication on the app.
+Required Reading: [MSDN](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-8.0#configure-https-in-appsettingsjson)
 1. Have your cert files handy.
 2. Open up appSettings.json and locate the https endpoint configuration
 3. Modify the values with the location of the SSL cert.
