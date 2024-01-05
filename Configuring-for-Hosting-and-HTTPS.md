@@ -15,3 +15,17 @@ Required Reading: [MSDN](https://learn.microsoft.com/en-us/aspnet/core/fundament
 2. Open up appSettings.json and locate the https endpoint configuration
 3. Modify the values with the location of the SSL cert.
 4. Save and restart the application.
+
+```
+"Kestrel": {
+    "Endpoints": {
+      "https": {
+        "Url": "https://localhost:5000",
+	"Certificate": {
+		"Path": "lubelogger.pem",
+		"KeyPath": "lubelogger.key"
+	}
+      }
+    }
+  },
+```
