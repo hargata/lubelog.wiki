@@ -9,7 +9,7 @@ This app runs on Kestrel and runs on localhost by default, if you wish to host i
 5. Save and restart the application.
 
 ## Configuring for HTTPS
-If you plan on hosting and reaching this application outside of your network, you will need to configure HTTPS and enable authentication.
+If you plan on hosting and reaching this application outside of your network, you will need to configure HTTPS. Additionally, you should also enable authentication on the app.
 1. Have your cert files handy.
 2. Open up appSettings.json and locate the https endpoint configuration
 3. Modify the values with the location of the SSL cert.
