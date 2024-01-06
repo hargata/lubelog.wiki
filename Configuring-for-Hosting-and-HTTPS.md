@@ -29,3 +29,5 @@ Required Reading: [MSDN](https://learn.microsoft.com/en-us/aspnet/core/fundament
     }
   },
 ```
+
+[Watch This Tutorial on YouTube](https://www.youtube.com/watch?v=3u1WMfnta04)
