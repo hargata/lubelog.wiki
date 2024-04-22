@@ -16,6 +16,8 @@ Occasionally you will find a LubeLogger Docker image tagged `edge`
 
 Edge-tagged Docker images contains the latest changes merged into `main` and hence may contain unstable/untested functionalities/bug fixes. Use this at your own discretion. 
 
+Once the changes have been tested thoroughly, we will create a release and a new Docker image will be created tagged with the version number. There is no fixed time frame for the QA/Testing phase, so there is a chance that a feature/fix will remain in the edge tagged image for an extended period of time.
+
 # Developer Documentation
 
 The following section is specifically for developers: those wishing to build LubeLogger on their own and/or contribute to the project
