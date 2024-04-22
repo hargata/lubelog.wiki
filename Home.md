@@ -34,3 +34,10 @@ This wiki is specifically for developers: those wishing to build LubeLogger on t
 
 1. Clone this repository
 2. Run `docker build --build-arg="TARGETARCH=linux/amd64" -t lubelogger -f Dockerfile .`
+
+
+# Edge Releases
+
+Occasionally you will find a LubeLogger Docker image tagged `edge`
+
+Edge-tagged Docker images contains the latest changes merged into `main` and hence may contain unstable/untested functionalities/bug fixes. Use this at your own discretion. 
