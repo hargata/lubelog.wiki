@@ -40,8 +40,8 @@ LubeLogger is not
 * Budget Management(e.g: YNAB/Actual)
   * LubeLogger tracks expenses and is intentionally designed to not able to record revenues(see PR #843 if you wish to fork)
   * If you're generating revenue from your vehicles(renting it out, etc), you can record the maintenance expenses but not the revenue.
-  * Unfortunately this also means that you also can't record EV tax credits for your EVs to offset total ownership costs.
+  * Unfortunately this also means that you can't record EV tax credits for your EVs to offset total ownership costs.
   * You can record car payments in the Taxes tab, but Loan Tracking/Amortization will never be supported.
 * Inventory Management(e.g.: ERP)
-  * The Supplies tab is not designed to track supplies which you have purchased and then sold.
+  * The Supplies tab is designed to track parts and supplies you purchased for your vehicles, not to track supplies which you have purchased and then sold.
   * Do not use LubeLogger to track merchandise and Cost of Goods Sold(COGS), it does not support LIFO/FIFO, sales tax payable, etc, you need to invest in an actual ERP if that is your use case.
