@@ -18,7 +18,7 @@ Most likely, but understand that the goal isn't to replace spreadsheets of every
 
 This request comes in a lot, and it's usually for Insurance/Car Wash/Parking/Loan Payments/Citations.
 
-First, make sure that this isn't something that can already be achieved in the Taxes tab with tags. 
+First, make sure that this isn't something that can already be achieved in the Taxes tab with tags. We're not going to add more tabs that are functionally identical to the Taxes tab just with a different label, because to do so would result in a near infinite amount of tabs that we have to support and maintain, which is unfeasible at _any_ scale.
 
 The Taxes tab is designed to be a catch-all for any vehicle expenses that are unrelated to the odometer reading at the time the expense is incurred. Example: you're going to be paying registration on your vehicle annually regardless of whether you drove 10 miles or 1000 miles.
 
