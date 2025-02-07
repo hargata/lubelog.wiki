@@ -22,7 +22,7 @@ First, make sure that this isn't something that can already be achieved in the T
 
 The Taxes tab is designed to be a catch-all for any vehicle expenses that are unrelated to the odometer reading at the time the expense is incurred. Example: you're going to be paying registration on your vehicle annually regardless of whether you drove 10 miles or 1000 miles.
 
-You can utilize the tags, [API](https://docs.lubelogger.com/Advanced/API), and [Custom Widgets](https://docs.lubelogger.com/Advanced/Custom%20Widgets) functionality to display costs breakdown based on tags.
+You can utilize the tags, [API](https://docs.lubelogger.com/Advanced/API), and [Custom Widgets](https://docs.lubelogger.com/Advanced/Custom%20Widgets) functionality to display costs breakdown based on tags in the dashboard if reporting is the end goal.
 
 Pseudo code:
 ```
