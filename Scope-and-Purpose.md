@@ -12,7 +12,7 @@ The scope of this project, as established since its inception, is to track vehic
 
 ## Can LubeLogger replace my spreadsheet?
 
-Most likely, but understand that the goal isn't to replace spreadsheets of every possible shape and size. Spreadsheets created to track vehicle costs can vary wildly from people to people. It is unlikely that we will add modifications to the project so that it becomes a drop-in replacement for your specific spreadsheet.
+Most likely, but understand that the goal isn't to replace spreadsheets of every possible shape and size. Spreadsheets created to track vehicle costs can vary wildly from people to people. It is unlikely that we will add modifications to the project so that it becomes a drop-in replacement for your specific spreadsheet, but if you think it's a feature that will be greatly beneficial for the user base, submit a feature request for it.
 
 ### I want to use LubeLogger but it's missing tabs I want.
 
